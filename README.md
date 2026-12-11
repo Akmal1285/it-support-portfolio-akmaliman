@@ -1,18 +1,18 @@
 # 💻 IT Support & Operations Portfolio – Muhammad Akmal Iman
 
-Welcome to my portfolio! I am an **IT Graduate specializing in IT Operations and Governance**. I bridge the gap between technical troubleshooting and business efficiency through standardized SOPs, strategic procurement, and cloud-native solutions.
+Welcome to my portfolio! I am an **IT Engineer focused on IT Support, Systems Maintenance, and Operations**. I help keep endpoints, networks, and business workflows running reliably through practical troubleshooting, automation scripts, and clear SOPs.
 
 ---
 
 ## 📂 Strategic IT Operations & Governance (Featured)
-*These projects demonstrate my ability to manage IT from a business perspective, focusing on cost-control, vendor management, and security policy.*
+*These projects demonstrate practical support governance, vendor evaluation, and structured operational documentation.*
 
 | Project | Description |
 |:--- |:--- |
-| 📋 **[IT Governance: New Hire Onboarding SOP](./Documentation/IT-Onboarding-SOP.md)** | Standardized framework for device provisioning and identity management for 100% security compliance. |
-| 💻 **[Hardware & M365 Licensing Standardization](./Documentation/Hardware-Comparison-Report.md)** | Procurement study evaluating Dell/Lenovo/HP and M365 licensing (Standard vs Premium) to optimize OpEx. |
-| 📶 **[ISP Vendor Evaluation & Budgeting](./Documentation/ISP-Vendor-Comparison.md)** | Market comparison of Malaysian Business ISPs (TM, TIME, Maxis) focusing on SLA and annual budgeting. |
-| 🛰️ **[OT Network Infrastructure & Node Setup](./OT-Network-Infrastructure-Node-Setup)** | Case study on MPLS-TP protocol transition analysis, XTRAN node provisioning, cybersecurity evaluation, and technical SOP creation. |
+| 📋 **[IT Governance: New Hire Onboarding SOP](./Documentation/IT-Onboarding-SOP.md)** | Standardized framework for device provisioning and identity management for security compliance. |
+| 💻 **[Hardware & M365 Licensing Standardization](./Documentation/Hardware-Comparison-Report.md)** | Procurement study evaluating Dell/Lenovo/HP and M365 licensing to optimize OpEx. |
+| 📶 **[ISP Vendor Evaluation & Budgeting](./Documentation/ISP-Vendor-Comparison.md)** | Market comparison of Malaysian Business ISPs (TM, TIME, Maxis) focusing on SLA and budgeting. |
+| 🛰️ **[OT Network Infrastructure & Node Setup](./OT-Network-Infrastructure-Node-Setup)** | Case study on MPLS-TP protocol transition analysis, XTRAN node setup, fiber testing notes, and technical documentation. |
 
 ---
 
@@ -38,19 +38,23 @@ Welcome to my portfolio! I am an **IT Graduate specializing in IT Operations and
 ### 🛠️ Automation & Support Tools
 | Project | Description |
 |:--- |:--- |
-| [PowerShell Local User Automation](./powershell-local-user-automation) | Automated multiple account creations via scripting for fast onboarding. |
-| [Google Sheets Ticketing System](./IT-Helpdesk-Ticketing-System) | No-code helpdesk solution using Google Forms and Sheets for ticket management. |
+| [Windows Batch Support Toolkit](./windows-batch-support-toolkit) | Practical Windows Batch scripts for routine Level 1 support diagnostics and maintenance. |
+| [PowerShell Local User Automation](./powershell-local-user-automation) | Automated local account creation via scripting for faster setup. |
+| [Google Sheets Ticketing System](./IT-Helpdesk-Ticketing-System) | No-code helpdesk solution using Google Forms and Sheets for ticket tracking. |
 | [MySQL Helpdesk Ticket System](./MySQL-ticket-case-study) | CRUD operations and helpdesk workflow simulation via CMD/SQL. |
 | [Windows Backup & Restore](./Windows-Backup-and-Restore) | System image and file-level backup/recovery operations. |
 
 ### 🌐 Networking & Troubleshooting
 | Project | Description |
 |:--- |:--- |
+| [Outlook Client Setup & DNS Lookup SOP](./outlook-client-setup-and-dns-lookup) | Step-by-step guide for MX/Autodiscover DNS lookups and manual/automated Outlook client configuration. |
+| [Outlook L1 Troubleshooting Playbook](./outlook-l1-troubleshooting-playbook) | Level 1 guide covering Outlook search indexing, outbox stalls, credential loops, crashes, `.pst` repairs, and quotas. |
+| [Fix Outlook `.ost` Profile Error](./fix-outlook-ost-profile-error) | Case study resolving `.ost` cache/profile initialization errors and rebuilding Outlook profiles. |
+| [Fix Corrupt User Profile](./fix-corrupt-user-profile-case-study) | Diagnosed and repaired corrupted Windows 10 user profiles. |
 | [Small Office Network Setup](./small-office-network-setup) | Designed office network in Cisco Packet Tracer; IP assignment and VLAN testing. |
-| [Layer 2 Network Segmentation (VLANs)](./vlan-segmentation-lab) | Configured VLANs 10 (Sales) and 20 (HR), reducing the broadcast domain and preventing unauthorized cross-department access. |
+| [Layer 2 Network Segmentation (VLANs)](./vlan-segmentation-lab) | Configured VLANs 10 (Sales) and 20 (HR), reducing broadcast domains and segmenting traffic. |
 | [Networking Essentials](./networking) | Diagnostics with `ping`, `tracert`, and DNS troubleshooting. |
-| [Fix Corrupt User Profile](./fix-corrupt-user-profile-case-study) | Diagnosed and repaired corrupted Windows 10 profiles. |
-| [Helpdesk Documentation Series](./helpdesk-ticket-documentation) | Professional ticket documentation and troubleshooting workflows. |
+| [Helpdesk Documentation Series](./helpdesk-ticket-documentation) | Structured ticket documentation and troubleshooting workflows. |
 
 ---
 
@@ -61,14 +65,13 @@ Welcome to my portfolio! I am an **IT Graduate specializing in IT Operations and
 ---
 
 ## ⚙️ Skills Demonstrated
-- **OT & Enterprise Infrastructure:** MPLS-TP Protocol Analysis, XTRAN Node Setup, Fiber Diagnostics (OTDR/Power Meter), Industrial Ethernet.
-- **Governance & Operations:** IT Procurement, Technical SOP Development, Vendor Technical Research, Documentation Control.
-- **Administration & Security:** Active Directory, Azure AD, Windows Server, Linux CLI, Trend Micro Endpoint Protection, Veeam Backup & Recovery.
-- **Automation:** PowerShell Scripting, SQL Log Analysis.
-- **Security:** BitLocker, MFA, GPO Hardening, Firewall Management.
+- **L1 Support & Endpoint Ops:** Ticket Handling, Windows Troubleshooting, Outlook/Email Setup, Profile & `.ost`/`.pst` Recovery, Printers & Peripherals.
+- **Scripting & Automation:** Windows Batch Scripts, PowerShell Scripting, SQL Basics.
+- **Administration & Cloud:** Active Directory, Microsoft Entra ID / Azure AD, Windows Server, Linux CLI, MFA, BitLocker, GPO Hardening.
+- **Networking & OT Exposure:** DNS (`nslookup`), VLANs, Cisco Packet Tracer, OTDR/Power Meter Testing Assistance, MPLS-TP & XTRAN Node Familiarization.
 
 ---
 
 ## 👨‍💻 About Me
-- 🌍 Based in Kedah, Malaysia (Available for roles nationwide).
+- 🌍 Based in Malaysia (Available for IT roles nationwide).
 - 📂 [GitHub Portfolio](https://github.com/Akmal1285/it-support-portfolio-akmaliman)
